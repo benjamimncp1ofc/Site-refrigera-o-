@@ -970,7 +970,7 @@ class Component extends DCLogic {
 
 <style>
 .svc-card{cursor:pointer;transition:box-shadow .35s ease,border-color .35s ease,transform .35s ease}
-.svc-card:hover,.svc-card:active,.svc-card:focus-visible{border-color:rgba(46,163,232,.95)!important;box-shadow:0 0 0 1px rgba(46,163,232,.8),0 0 28px rgba(46,163,232,.55),0 18px 44px rgba(0,0,0,.45);transform:translateY(-3px)}
+.svc-card:hover,.svc-card:active,.svc-card:focus-visible,.svc-card.glow-on{border-color:rgba(46,163,232,.95)!important;box-shadow:0 0 0 1px rgba(46,163,232,.8),0 0 28px rgba(46,163,232,.55),0 18px 44px rgba(0,0,0,.45);transform:translateY(-3px)}
 #wa-float{position:fixed;right:16px;bottom:16px;z-index:80;display:flex;align-items:center;gap:9px;background:#22C55E;color:#04150a;font:600 14px Jost,sans-serif;padding:14px 18px;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.45);transition:opacity .3s ease,transform .3s ease}
 #wa-float:active{transform:scale(.97)}
 </style>
@@ -997,6 +997,30 @@ function wire(){
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(wire,600);});
 else setTimeout(wire,600);
 setTimeout(wire,2500);
+})();
+</script>
+<script>
+(function(){
+var atual=null;
+function acende(el){
+  if(atual===el) return;
+  if(atual) atual.classList.remove('glow-on');
+  atual=el;
+  if(atual) atual.classList.add('glow-on');
+}
+function noPonto(x,y){
+  var el=document.elementFromPoint(x,y);
+  var card=el?el.closest('.svc-card'):null;
+  acende(card);
+}
+window.addEventListener('touchmove',function(e){
+  var t=e.touches[0]; if(t) noPonto(t.clientX,t.clientY);
+},{passive:true});
+window.addEventListener('touchstart',function(e){
+  var t=e.touches[0]; if(t) noPonto(t.clientX,t.clientY);
+},{passive:true});
+window.addEventListener('touchend',function(){setTimeout(function(){acende(null);},350);},{passive:true});
+window.addEventListener('mousemove',function(e){noPonto(e.clientX,e.clientY);},{passive:true});
 })();
 </script>
 </body></html>
