@@ -583,7 +583,7 @@ svg{display:block}
   &quot;accent&quot;: {&quot;editor&quot;: &quot;color&quot;, &quot;default&quot;: &quot;#2EA3E8&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Marca&quot;, &quot;options&quot;: [&quot;#2EA3E8&quot;, &quot;#4FB6F4&quot;, &quot;#9FC3D8&quot;, &quot;#E8E4DA&quot;]},
   &quot;intro&quot;: {&quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Marca&quot;},
   &quot;motion&quot;: {&quot;editor&quot;: &quot;range&quot;, &quot;default&quot;: 1, &quot;min&quot;: 0, &quot;max&quot;: 1.6, &quot;step&quot;: 0.1, &quot;tsType&quot;: &quot;number&quot;, &quot;section&quot;: &quot;Movimento&quot;},
-  &quot;heroDepth&quot;: {&quot;editor&quot;: &quot;range&quot;, &quot;default&quot;: 150, &quot;min&quot;: 160, &quot;max&quot;: 420, &quot;step&quot;: 20, &quot;unit&quot;: &quot;vh&quot;, &quot;tsType&quot;: &quot;number&quot;, &quot;section&quot;: &quot;Movimento&quot;},
+  &quot;heroDepth&quot;: {&quot;editor&quot;: &quot;range&quot;, &quot;default&quot;: 260, &quot;min&quot;: 160, &quot;max&quot;: 420, &quot;step&quot;: 20, &quot;unit&quot;: &quot;vh&quot;, &quot;tsType&quot;: &quot;number&quot;, &quot;section&quot;: &quot;Movimento&quot;},
   &quot;showProgress&quot;: {&quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Movimento&quot;},
   &quot;spotlight&quot;: {&quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Marca&quot;}
 }">
@@ -786,7 +786,7 @@ class Component extends DCLogic {
       if (cta) { cta.style.padding = '13px 24px'; cta.style.letterSpacing = '0.2em'; }
       if (lbl) lbl.textContent = 'Solicitar orçamento';
     }
-    this.el.track.style.height = (mob ? 190 : (this.props.heroDepth === undefined ? 150 : this.props.heroDepth)) + 'vh';
+    this.el.track.style.height = (mob ? 190 : (this.props.heroDepth === undefined ? 260 : this.props.heroDepth)) + 'vh';
     this.tuneType(mob);
   }
 
@@ -992,14 +992,6 @@ function wire(){
   var contato=document.getElementById('contato'),fl=document.getElementById('wa-float');
   if(contato&&fl&&'IntersectionObserver' in window){
     new IntersectionObserver(function(es){es.forEach(function(e){fl.style.opacity=e.isIntersecting?'0':'1';fl.style.pointerEvents=e.isIntersecting?'none':'auto';});}).observe(contato);
-  }
-  // intro: pula no primeiro toque/rolagem ou apos 1,4s
-  var skip=[].slice.call(document.querySelectorAll('button,a')).filter(function(el){return el.textContent.trim()==='Pular';})[0];
-  if(skip){
-    var done=false,fn=function(){if(done)return;done=true;skip.click();};
-    setTimeout(fn,1400);
-    window.addEventListener('touchstart',fn,{once:true,passive:true});
-    window.addEventListener('wheel',fn,{once:true,passive:true});
   }
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',function(){setTimeout(wire,600);});
