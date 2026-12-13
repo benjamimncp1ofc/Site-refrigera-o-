@@ -1,0 +1,605 @@
+<helmet>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="crossorigin">
+<style>/* cyrillic-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("4768aa96-e8df-4179-99c8-d8b1030b7119") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("33340120-292e-43f1-a852-28ba511e670e") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("ff42ea09-b4a4-4662-bdb0-f06a13f763b7") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("0bb8e6e6-8103-449f-9f73-878d10de0044") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("0058262e-1d55-42c5-aa4f-ff72818d9fe8") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("4768aa96-e8df-4179-99c8-d8b1030b7119") format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("33340120-292e-43f1-a852-28ba511e670e") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* vietnamese */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("ff42ea09-b4a4-4662-bdb0-f06a13f763b7") format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("0bb8e6e6-8103-449f-9f73-878d10de0044") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Cormorant Garamond';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("0058262e-1d55-42c5-aa4f-ff72818d9fe8") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("a6852d65-704e-4c77-a27f-6a6d237ab361") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("ee78c52d-b91d-48cc-bb55-d38107593f46") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("6fde25b4-e2c6-4462-82ec-fbacaa6b59d2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("a6852d65-704e-4c77-a27f-6a6d237ab361") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("ee78c52d-b91d-48cc-bb55-d38107593f46") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("6fde25b4-e2c6-4462-82ec-fbacaa6b59d2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* cyrillic */
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("a6852d65-704e-4c77-a27f-6a6d237ab361") format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("ee78c52d-b91d-48cc-bb55-d38107593f46") format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Jost';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("6fde25b4-e2c6-4462-82ec-fbacaa6b59d2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<script src="d37b0423-2d81-4e57-9016-bb6840849810"></script>
+<script src="1c49789b-7877-4604-b16e-b444f2046732"></script>
+<style>
+*{box-sizing:border-box}
+html{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body{margin:0;background:#0A111E;color:#F4F1EA}
+a{color:#F4F1EA;text-decoration:none}
+a:hover{color:#E4C79C}
+svg{display:block}
+@keyframes ivReveal{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes ivScale{from{transform:scale(1.08)}to{transform:scale(1)}}
+@keyframes lineUp{from{transform:translate3d(0,112%,0)}to{transform:translate3d(0,0,0)}}
+@keyframes fadeUp{from{opacity:0;transform:translate3d(0,16px,0)}to{opacity:1;transform:none}}
+@keyframes ruleIn{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes softIn{from{opacity:0}to{opacity:1}}
+@keyframes flowDash{to{stroke-dashoffset:-900}}
+@keyframes logoIn{from{opacity:0;transform:scale(0.93);filter:blur(6px)}to{opacity:1;transform:scale(1);filter:blur(0)}}
+@keyframes haloIn{from{opacity:0;transform:scale(0.7)}to{opacity:1;transform:scale(1)}}
+@keyframes sheen{0%{opacity:0.55}50%{opacity:1}100%{opacity:0.55}}
+</style>
+</helmet>
+
+<div style="position:relative;background:#0A111E;font-family:'Jost',system-ui,sans-serif;font-weight:300">
+
+<div data-bar="progress" style="position:fixed;top:0;left:0;right:0;height:1px;z-index:70;pointer-events:none;background:rgba(244,241,234,0.07)">
+<div data-bar="fill" style="height:100%;width:100%;transform:scaleX(0);transform-origin:0 50%;background:rgba(228,199,156,0.75)"></div>
+</div>
+
+<div data-el="intro" style="position:fixed;inset:0;z-index:90;display:flex;align-items:center;justify-content:center;background:#000;transition:opacity 950ms cubic-bezier(.16,1,.3,1)">
+<div data-el="introInner" style="display:flex;flex-direction:column;align-items:center;gap:clamp(16px,2.8vh,30px);padding:24px;transition:transform 1050ms cubic-bezier(.16,1,.3,1)">
+<div style="position:relative;display:flex;align-items:center;justify-content:center;animation:logoIn 1.7s cubic-bezier(.16,1,.3,1) 0.35s both">
+<span style="position:absolute;width:132%;height:210%;border-radius:50%;pointer-events:none;background:radial-gradient(ellipse at center,rgba(56,158,228,0.26),rgba(56,158,228,0.07) 46%,rgba(56,158,228,0) 70%);animation:haloIn 2.2s ease 0.55s both"></span>
+<img src="681cdcc3-580b-47b9-a628-a4dfab6c2276" alt="Edu Frio" style="position:relative;display:block;width:min(52vw,340px);height:auto;filter:drop-shadow(0 20px 50px rgba(30,120,200,0.32))">
+</div>
+<div style="overflow:hidden;padding-bottom:2px">
+<div style="animation:lineUp 1.15s cubic-bezier(.16,1,.3,1) 1.35s both;font-size:clamp(30px,5.6vw,62px);font-weight:300;line-height:1.05;letter-spacing:0.2em;padding-left:0.2em;color:#FBF9F5">EDU FRIO</div>
+</div>
+<div style="width:min(62vw,300px);height:2px;border-radius:2px;transform-origin:center;animation:ruleIn 1.15s cubic-bezier(.16,1,.3,1) 1.95s both;background:linear-gradient(90deg,rgba(56,158,228,0),#4FB6F4 18%,#8FDBFF 50%,#4FB6F4 82%,rgba(56,158,228,0));box-shadow:0 0 16px rgba(79,182,244,0.8),0 0 44px rgba(56,158,228,0.42)"></div>
+<div style="animation:fadeUp 1.2s cubic-bezier(.16,1,.3,1) 2.35s both;font-size:clamp(10px,1.5vw,13px);letter-spacing:0.5em;text-transform:uppercase;padding-left:0.5em;color:rgba(244,241,234,0.74)">Refrigeração</div>
+</div>
+<button data-el="skip" style="position:absolute;right:clamp(18px,3vw,34px);bottom:clamp(18px,3vw,30px);padding:9px 16px;border:1px solid rgba(244,241,234,0.2);border-radius:999px;background:transparent;font-family:inherit;font-size:9.5px;letter-spacing:0.26em;text-transform:uppercase;color:rgba(244,241,234,0.55);cursor:pointer;animation:softIn 1s ease 2.6s both">Pular</button>
+</div>
+
+<header data-el="header" data-gate="1" style="position:fixed;top:0;left:0;right:0;z-index:65;display:flex;align-items:center;justify-content:space-between;gap:clamp(16px,3vw,40px);padding:26px clamp(20px,4vw,56px);border-bottom:1px solid rgba(244,241,234,0);transition:padding 500ms cubic-bezier(.16,1,.3,1),background-color 500ms ease,border-color 500ms ease;animation:softIn 1.2s ease 0.2s both;animation-play-state:paused">
+<a href="#inicio" style="display:flex;align-items:center;gap:13px">
+<img src="681cdcc3-580b-47b9-a628-a4dfab6c2276" alt="Edu Frio" style="display:block;height:30px;width:auto">
+<span style="display:flex;flex-direction:column;gap:3px">
+<span style="font-size:13.5px;font-weight:500;letter-spacing:0.22em;line-height:1">EDU FRIO</span>
+<span style="font-size:8.5px;letter-spacing:0.34em;line-height:1;color:rgba(244,241,234,0.55)">REFRIGERAÇÃO</span>
+</span>
+</a>
+<nav data-el="nav" style="display:flex;align-items:center;gap:clamp(18px,2.6vw,42px);font-size:10.5px;letter-spacing:0.24em;text-transform:uppercase">
+<a href="#inicio" style="display:flex;flex-direction:column;align-items:center;gap:7px">Início<span data-accent="bg" style="display:block;width:100%;height:1px;background:#E4C79C"></span></a>
+<a href="#servicos" style="color:rgba(244,241,234,0.66)">Serviços</a>
+<a href="#sobre" style="color:rgba(244,241,234,0.66)">Sobre</a>
+<a href="#contato" style="color:rgba(244,241,234,0.66)">Contato</a>
+</nav>
+<a data-wa="1" data-el="ctaTop" data-accent="border" href="https://wa.me/559891717286" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:10px;padding:13px 24px;border:1px solid rgba(228,199,156,0.5);border-radius:999px;font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:#E4C79C;white-space:nowrap;transition:background-color 400ms ease" style-hover="background-color:rgba(228,199,156,0.1)"><span data-el="ctaTopLabel">Solicitar orçamento</span></a>
+</header>
+
+<div id="inicio" data-el="track" style="position:relative;height:260vh">
+<div data-el="stage" style="position:sticky;top:0;height:100vh;overflow:hidden;z-index:1">
+
+<div data-el="photoWrap" data-gate="1" style="position:absolute;inset:0;overflow:hidden;animation:ivReveal 1.9s cubic-bezier(0.16,1,0.3,1) 0.1s both;animation-play-state:paused">
+<div data-el="photo" data-gate="1" style="position:absolute;inset:0;will-change:transform;animation:ivScale 2.6s cubic-bezier(0.16,1,0.3,1) 0.1s both;animation-play-state:paused">
+<image-slot id="site-hero" shape="rect" fit="cover" src="a4aab854-4807-475f-985a-a88d77cc54ae" placeholder="Arraste a fotografia principal" style="width:100%;height:100%"></image-slot>
+</div>
+</div>
+<div data-el="scrim" style="position:absolute;inset:0;pointer-events:none;opacity:1;background:linear-gradient(180deg,rgba(10,17,30,0.72) 0%,rgba(10,17,30,0.12) 26%,rgba(10,17,30,0.10) 46%,rgba(10,17,30,0.72) 88%,rgba(10,17,30,0.95) 100%)"></div>
+<div data-el="scrim2" style="position:absolute;inset:0;pointer-events:none;background:linear-gradient(96deg,rgba(10,17,30,0.78) 0%,rgba(10,17,30,0.30) 42%,rgba(10,17,30,0) 68%)"></div>
+
+<div data-el="heroui" style="position:absolute;inset:0;pointer-events:none;will-change:transform,opacity">
+<div data-el="heroRow" style="position:absolute;left:clamp(20px,4vw,56px);right:clamp(20px,4vw,56px);bottom:clamp(56px,11vh,120px);display:flex;align-items:flex-end;justify-content:space-between;gap:clamp(24px,5vw,72px);flex-wrap:wrap">
+
+<div style="display:flex;flex-direction:column;gap:clamp(16px,1.8vw,26px);max-width:640px;min-width:min(300px,100%)">
+<div style="overflow:hidden">
+<div data-accent="text" data-gate="1" style="animation:lineUp 1.15s cubic-bezier(0.16,1,0.3,1) 0.45s both;animation-play-state:paused;font-size:10.5px;letter-spacing:0.32em;text-transform:uppercase;color:#E4C79C">Ar-condicionado, refrigeração e peças</div>
+</div>
+<h1 style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;font-size:clamp(31px,3.9vw,56px);line-height:1.16;letter-spacing:-0.008em;color:#FBF9F5">
+<span style="display:block;overflow:hidden"><span data-gate="1" style="display:block;animation:lineUp 1.25s cubic-bezier(0.16,1,0.3,1) 0.58s both;animation-play-state:paused">Conforto, tecnologia e eficiência</span></span>
+<span style="display:block;overflow:hidden"><span data-gate="1" style="display:block;animation:lineUp 1.25s cubic-bezier(0.16,1,0.3,1) 0.7s both;animation-play-state:paused">em todos os ambientes.</span></span>
+</h1>
+<p data-gate="1" style="margin:0;max-width:47ch;font-size:13.5px;line-height:1.9;letter-spacing:0.02em;color:rgba(244,241,234,0.76);text-wrap:pretty;animation:fadeUp 1.2s cubic-bezier(0.16,1,0.3,1) 0.86s both;animation-play-state:paused">Instalação, manutenção, assistência técnica e peças para refrigeração — para residências, comércios e empresas.</p>
+<div data-gate="1" style="display:flex;align-items:center;gap:clamp(18px,2.4vw,34px);flex-wrap:wrap;pointer-events:auto;animation:fadeUp 1.2s cubic-bezier(0.16,1,0.3,1) 1s both;animation-play-state:paused">
+<a data-wa="1" data-spot="1" data-accent="fill" href="https://wa.me/559891717286" target="_blank" rel="noopener" style="position:relative;overflow:hidden;display:flex;align-items:center;gap:12px;padding:15px 27px;border-radius:999px;background:#E4C79C;color:#0A111E;font-size:10.5px;font-weight:500;letter-spacing:0.2em;text-transform:uppercase">
+<span data-glow="1" style="position:absolute;top:0;left:0;width:220px;height:220px;margin:-110px 0 0 -110px;border-radius:50%;opacity:0;transition:opacity 500ms ease;pointer-events:none;background:radial-gradient(circle,rgba(255,255,255,0.5),rgba(255,255,255,0) 66%)"></span>
+<span style="position:relative">Solicitar orçamento</span>
+<span style="position:relative"><i data-lucide="arrow-right" width="15" height="15" stroke-width="1.5"></i></span>
+</a>
+<a href="#servicos" style="display:flex;align-items:center;gap:14px;font-size:10.5px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(244,241,234,0.88)">Conheça nossos serviços
+<span data-accent="border" style="display:flex;align-items:center;justify-content:center;width:26px;height:26px;border:1px solid rgba(228,199,156,0.55);border-radius:50%;color:#E4C79C"><i data-lucide="arrow-right" width="13" height="13" stroke-width="1.5"></i></span>
+</a>
+</div>
+</div>
+
+<div data-gate="1" style="display:flex;align-items:center;gap:12px;animation:fadeUp 1.3s cubic-bezier(0.16,1,0.3,1) 1.2s both;animation-play-state:paused">
+<span data-accent="text" style="color:#E4C79C"><i data-lucide="map-pin" width="22" height="22" stroke-width="1.1"></i></span>
+<span style="font-size:9.5px;letter-spacing:0.26em;text-transform:uppercase;line-height:1.7;color:rgba(244,241,234,0.7)">Atendimento em<br>São Luís e região</span>
+</div>
+
+</div>
+</div>
+</div>
+</div>
+
+<div data-el="curtain" style="position:relative;z-index:2;margin-top:-100vh;background:#0A111E">
+
+<section id="servicos" style="padding:clamp(74px,11vh,136px) clamp(20px,4vw,56px)">
+<div data-grid="svcOuter" style="max-width:1320px;margin:0 auto;display:grid;grid-template-columns:minmax(0,0.85fr) minmax(0,1.9fr);gap:clamp(36px,4vw,72px)">
+<div style="display:flex;flex-direction:column;gap:clamp(18px,2vw,28px);max-width:440px">
+<span data-reveal="1" data-accent="text" style="font-size:10.5px;letter-spacing:0.32em;text-transform:uppercase;color:#E4C79C">Nossos serviços</span>
+<h2 data-lines="1" style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;font-size:clamp(30px,3.3vw,47px);line-height:1.2;color:#FBF9F5">
+<span style="display:block;overflow:hidden"><span data-line="1" style="display:block">Do residencial</span></span>
+<span style="display:block;overflow:hidden"><span data-line="1" style="display:block">ao empresarial,</span></span>
+<span style="display:block;overflow:hidden"><span data-line="1" style="display:block">sempre com você.</span></span>
+</h2>
+<p data-reveal="1" data-d="180" style="margin:0;max-width:44ch;font-size:13.5px;line-height:1.9;color:rgba(244,241,234,0.7);text-wrap:pretty">Trabalhamos com as melhores marcas e tecnologias do mercado, garantindo o máximo de desempenho, segurança e economia para o seu ambiente.</p>
+<a data-reveal="1" data-d="260" href="#contato" style="align-self:flex-start;display:flex;align-items:center;gap:12px;margin-top:6px;padding:14px 25px;border:1px solid rgba(244,241,234,0.24);border-radius:999px;font-size:10px;letter-spacing:0.2em;text-transform:uppercase;white-space:nowrap;transition:border-color 400ms ease" style-hover="border-color:rgba(228,199,156,0.7)">Ver todos os serviços<i data-lucide="arrow-right" width="14" height="14" stroke-width="1.5"></i></a>
+</div>
+
+<div data-grid="svcCards" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.4vw,22px)">
+<div data-reveal="1" data-spot="1" style="position:relative;overflow:hidden;border:1px solid rgba(228,199,156,0.12);background:#0E1829">
+<span data-glow="1" style="position:absolute;top:0;left:0;width:300px;height:300px;margin:-150px 0 0 -150px;border-radius:50%;opacity:0;transition:opacity 500ms ease;pointer-events:none;background:radial-gradient(circle,rgba(228,199,156,0.16),rgba(228,199,156,0) 68%)"></span>
+<div style="position:relative;aspect-ratio:16/11;background:rgba(244,241,234,0.04)"><image-slot id="svc-1" shape="rect" fit="cover" src="2a69d85b-384d-4f9a-bc87-6660b1f89bf8" placeholder="Foto: instalação de split" style="width:100%;height:100%"></image-slot></div>
+<div style="position:relative;display:flex;gap:11px;padding:15px 16px 18px">
+<span data-accent="text" style="flex:0 0 auto;color:#E4C79C;padding-top:2px"><i data-lucide="wind" width="19" height="19" stroke-width="1.2"></i></span>
+<span style="display:flex;flex-direction:column;gap:8px">
+<span style="font-size:12.5px;font-weight:400;line-height:1.45;color:#FBF9F5">Instalação de<br>Ar-Condicionado</span>
+<span style="font-size:10.5px;line-height:1.65;letter-spacing:0.02em;color:rgba(244,241,234,0.55)">Projetos personalizados para cada ambiente.</span>
+</span>
+</div>
+</div>
+<div data-reveal="2" data-spot="1" style="position:relative;overflow:hidden;border:1px solid rgba(228,199,156,0.12);background:#0E1829">
+<span data-glow="1" style="position:absolute;top:0;left:0;width:300px;height:300px;margin:-150px 0 0 -150px;border-radius:50%;opacity:0;transition:opacity 500ms ease;pointer-events:none;background:radial-gradient(circle,rgba(228,199,156,0.16),rgba(228,199,156,0) 68%)"></span>
+<div style="position:relative;aspect-ratio:16/11;background:rgba(244,241,234,0.04)"><image-slot id="svc-2" shape="rect" fit="cover" src="ab4cd625-9146-45a1-beda-fc99d54042c1" placeholder="Foto: manutenção" style="width:100%;height:100%"></image-slot></div>
+<div style="position:relative;display:flex;gap:11px;padding:15px 16px 18px">
+<span data-accent="text" style="flex:0 0 auto;color:#E4C79C;padding-top:2px"><i data-lucide="wrench" width="19" height="19" stroke-width="1.2"></i></span>
+<span style="display:flex;flex-direction:column;gap:8px">
+<span style="font-size:12.5px;font-weight:400;line-height:1.45;color:#FBF9F5">Manutenção Preventiva<br>e Corretiva</span>
+<span style="font-size:10.5px;line-height:1.65;letter-spacing:0.02em;color:rgba(244,241,234,0.55)">Mais vida útil e alto desempenho.</span>
+</span>
+</div>
+</div>
+<div data-reveal="3" data-spot="1" style="position:relative;overflow:hidden;border:1px solid rgba(228,199,156,0.12);background:#0E1829">
+<span data-glow="1" style="position:absolute;top:0;left:0;width:300px;height:300px;margin:-150px 0 0 -150px;border-radius:50%;opacity:0;transition:opacity 500ms ease;pointer-events:none;background:radial-gradient(circle,rgba(228,199,156,0.16),rgba(228,199,156,0) 68%)"></span>
+<div style="position:relative;aspect-ratio:16/11;background:rgba(244,241,234,0.04)"><image-slot id="svc-3" shape="rect" fit="cover" src="4be97ece-bb5f-4076-99d3-cd8740f3ddb0" placeholder="Foto: refrigeração comercial" style="width:100%;height:100%"></image-slot></div>
+<div style="position:relative;display:flex;gap:11px;padding:15px 16px 18px">
+<span data-accent="text" style="flex:0 0 auto;color:#E4C79C;padding-top:2px"><i data-lucide="refrigerator" width="19" height="19" stroke-width="1.2"></i></span>
+<span style="display:flex;flex-direction:column;gap:8px">
+<span style="font-size:12.5px;font-weight:400;line-height:1.45;color:#FBF9F5">Refrigeração Comercial<br>e Industrial</span>
+<span style="font-size:10.5px;line-height:1.65;letter-spacing:0.02em;color:rgba(244,241,234,0.55)">Soluções para o seu negócio não parar.</span>
+</span>
+</div>
+</div>
+<div data-reveal="4" data-spot="1" style="position:relative;overflow:hidden;border:1px solid rgba(228,199,156,0.12);background:#0E1829">
+<span data-glow="1" style="position:absolute;top:0;left:0;width:300px;height:300px;margin:-150px 0 0 -150px;border-radius:50%;opacity:0;transition:opacity 500ms ease;pointer-events:none;background:radial-gradient(circle,rgba(228,199,156,0.16),rgba(228,199,156,0) 68%)"></span>
+<div style="position:relative;aspect-ratio:16/11;background:rgba(244,241,234,0.04)"><image-slot id="svc-4" shape="rect" fit="cover" src="4dace416-4d5b-40ce-88a3-f7ffaac3328b" placeholder="Arraste aqui uma foto de câmara fria" style="width:100%;height:100%"></image-slot></div>
+<div style="position:relative;display:flex;gap:11px;padding:15px 16px 18px">
+<span data-accent="text" style="flex:0 0 auto;color:#E4C79C;padding-top:2px"><i data-lucide="thermometer-snowflake" width="19" height="19" stroke-width="1.2"></i></span>
+<span style="display:flex;flex-direction:column;gap:8px">
+<span style="font-size:12.5px;font-weight:400;line-height:1.45;color:#FBF9F5">Câmaras Frias</span>
+<span style="font-size:10.5px;line-height:1.65;letter-spacing:0.02em;color:rgba(244,241,234,0.55)">Controle de temperatura com total segurança.</span>
+</span>
+</div>
+</div>
+<div data-reveal="5" data-spot="1" style="position:relative;overflow:hidden;border:1px solid rgba(228,199,156,0.12);background:#0E1829">
+<span data-glow="1" style="position:absolute;top:0;left:0;width:300px;height:300px;margin:-150px 0 0 -150px;border-radius:50%;opacity:0;transition:opacity 500ms ease;pointer-events:none;background:radial-gradient(circle,rgba(228,199,156,0.16),rgba(228,199,156,0) 68%)"></span>
+<div style="position:relative;aspect-ratio:16/11;background:#EEF1F4"><image-slot id="svc-5" shape="rect" fit="contain" src="a4f41e7e-59f4-4fd1-8e30-ef8819c9a804" placeholder="Foto: peças e componentes" style="width:100%;height:100%"></image-slot></div>
+<div style="position:relative;display:flex;gap:11px;padding:15px 16px 18px">
+<span data-accent="text" style="flex:0 0 auto;color:#E4C79C;padding-top:2px"><i data-lucide="package" width="19" height="19" stroke-width="1.2"></i></span>
+<span style="display:flex;flex-direction:column;gap:8px">
+<span style="font-size:12.5px;font-weight:400;line-height:1.45;color:#FBF9F5">Peças para<br>Refrigeração</span>
+<span style="font-size:10.5px;line-height:1.65;letter-spacing:0.02em;color:rgba(244,241,234,0.55)">Componentes originais com pronta entrega.</span>
+</span>
+</div>
+</div>
+<div data-reveal="6" data-spot="1" style="position:relative;overflow:hidden;border:1px solid rgba(228,199,156,0.12);background:#0E1829">
+<span data-glow="1" style="position:absolute;top:0;left:0;width:300px;height:300px;margin:-150px 0 0 -150px;border-radius:50%;opacity:0;transition:opacity 500ms ease;pointer-events:none;background:radial-gradient(circle,rgba(228,199,156,0.16),rgba(228,199,156,0) 68%)"></span>
+<div style="position:relative;aspect-ratio:16/11;background:rgba(244,241,234,0.04)"><image-slot id="svc-6" shape="rect" fit="cover" src="eb73e0f0-b8f7-4fba-89c2-97669a588beb" placeholder="Foto: assistência técnica" style="width:100%;height:100%"></image-slot></div>
+<div style="position:relative;display:flex;gap:11px;padding:15px 16px 18px">
+<span data-accent="text" style="flex:0 0 auto;color:#E4C79C;padding-top:2px"><i data-lucide="headset" width="19" height="19" stroke-width="1.2"></i></span>
+<span style="display:flex;flex-direction:column;gap:8px">
+<span style="font-size:12.5px;font-weight:400;line-height:1.45;color:#FBF9F5">Assistência Técnica</span>
+<span style="font-size:10.5px;line-height:1.65;letter-spacing:0.02em;color:rgba(244,241,234,0.55)">Atendimento rápido e especializado.</span>
+</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="sobre" data-grid="whyOuter" style="display:grid;grid-template-columns:minmax(0,0.78fr) minmax(0,1.22fr);align-items:stretch;background:#0C1424">
+<div style="position:relative;overflow:hidden;min-height:clamp(320px,52vh,560px)">
+<div data-px="26" style="position:absolute;inset:-6% 0;will-change:transform"><image-slot id="site-why" shape="rect" fit="cover" src="a3d75abe-8830-4bc6-9ca4-d0330efe061e" placeholder="Foto: técnico em serviço (vertical)" style="width:100%;height:100%"></image-slot></div>
+<div style="position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(10,17,30,0.2),rgba(12,20,36,0.55))"></div>
+</div>
+<div data-grid="whyInner" style="display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,0.65fr);gap:clamp(32px,4vw,64px);padding:clamp(56px,9vh,110px) clamp(20px,4vw,56px)">
+<div style="display:flex;flex-direction:column;gap:clamp(16px,1.8vw,24px)">
+<span data-reveal="1" data-accent="text" style="font-size:10.5px;letter-spacing:0.32em;text-transform:uppercase;color:#E4C79C">Por que escolher a gente</span>
+<h2 data-lines="1" style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;font-size:clamp(29px,3.1vw,44px);line-height:1.2;color:#FBF9F5">
+<span style="display:block;overflow:hidden"><span data-line="1" style="display:block">Qualidade, experiência</span></span>
+<span style="display:block;overflow:hidden"><span data-line="1" style="display:block">e compromisso.</span></span>
+</h2>
+<p data-reveal="1" data-d="200" style="margin:0;max-width:50ch;font-size:13.5px;line-height:1.95;color:rgba(244,241,234,0.7);text-wrap:pretty">Mais do que instalar equipamentos, entregamos tranquilidade. Nossa equipe é formada por profissionais qualificados e comprometidos em oferecer o melhor atendimento, com agilidade e transparência.</p>
+</div>
+<div style="display:flex;flex-direction:column;gap:clamp(14px,1.5vw,20px);padding-top:clamp(0px,2vw,34px)">
+<div data-reveal="1" style="display:flex;align-items:center;gap:14px"><span data-accent="text" style="color:#E4C79C"><i data-lucide="users" width="18" height="18" stroke-width="1.2"></i></span><span style="font-size:12.5px;letter-spacing:0.02em;color:rgba(244,241,234,0.9)">Equipe especializada</span></div>
+<div data-reveal="2" style="display:flex;align-items:center;gap:14px"><span data-accent="text" style="color:#E4C79C"><i data-lucide="clock" width="18" height="18" stroke-width="1.2"></i></span><span style="font-size:12.5px;letter-spacing:0.02em;color:rgba(244,241,234,0.9)">Atendimento rápido</span></div>
+<div data-reveal="3" style="display:flex;align-items:center;gap:14px"><span data-accent="text" style="color:#E4C79C"><i data-lucide="badge-check" width="18" height="18" stroke-width="1.2"></i></span><span style="font-size:12.5px;letter-spacing:0.02em;color:rgba(244,241,234,0.9)">Produtos de qualidade</span></div>
+<div data-reveal="4" style="display:flex;align-items:center;gap:14px"><span data-accent="text" style="color:#E4C79C"><i data-lucide="shield-check" width="18" height="18" stroke-width="1.2"></i></span><span style="font-size:12.5px;letter-spacing:0.02em;color:rgba(244,241,234,0.9)">Garantia nos serviços</span></div>
+<div data-reveal="5" style="display:flex;align-items:center;gap:14px"><span data-accent="text" style="color:#E4C79C"><i data-lucide="life-buoy" width="18" height="18" stroke-width="1.2"></i></span><span style="font-size:12.5px;letter-spacing:0.02em;color:rgba(244,241,234,0.9)">Suporte pós-venda</span></div>
+</div>
+</div>
+</section>
+
+<section id="conforto" data-el="cfTrack" style="position:relative;height:300vh;background:#070C15;border-top:1px solid rgba(228,199,156,0.1)">
+<div data-el="cfStage" data-grid="cfStage" style="position:sticky;top:0;height:100vh;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:center;gap:clamp(24px,4vw,62px);padding:clamp(48px,8vh,92px) clamp(20px,4vw,56px)">
+
+<div data-el="cfText" style="display:flex;flex-direction:column;gap:clamp(13px,1.7vw,22px);min-width:0">
+<span data-el="cfR0" data-accent="text" style="font-size:10.5px;letter-spacing:0.32em;text-transform:uppercase;color:#E4C79C">Conforto em movimento</span>
+<h2 data-el="cfR1" style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;font-size:clamp(27px,3.1vw,45px);line-height:1.16;letter-spacing:-0.008em;color:#FBF9F5;text-wrap:pretty">Do calor ao conforto.<br>Em poucos movimentos.</h2>
+<p data-el="cfLead" style="margin:0;max-width:44ch;font-size:13px;line-height:1.9;color:rgba(244,241,234,0.68);text-wrap:pretty">Cada instalação começa com uma necessidade. Nosso trabalho transforma tecnologia em conforto, eficiência e tranquilidade.</p>
+
+<div data-el="cfR2" style="display:flex;align-items:center;gap:clamp(18px,2.6vw,36px);flex-wrap:wrap;padding-top:clamp(4px,1vw,10px)">
+<div style="display:flex;align-items:flex-start;gap:14px">
+<div style="display:flex;align-items:baseline;gap:2px;min-width:112px">
+<span data-el="cfTemp" style="font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(44px,4.6vw,66px);line-height:0.9;color:#FBF9F5">32</span>
+<span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(20px,2vw,28px);line-height:1;color:rgba(244,241,234,0.6)">°C</span>
+</div>
+<div style="display:flex;flex-direction:column;gap:7px;padding-top:4px">
+<span data-el="cfStop0" style="font-size:9.5px;letter-spacing:0.22em;color:rgba(244,241,234,0.3)">32°</span>
+<span data-el="cfStop1" style="font-size:9.5px;letter-spacing:0.22em;color:rgba(244,241,234,0.3)">26°</span>
+<span data-el="cfStop2" style="font-size:9.5px;letter-spacing:0.22em;color:rgba(244,241,234,0.3)">22°</span>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:7px;min-width:min(200px,100%)">
+<span data-accent="text" style="font-size:10px;letter-spacing:0.28em;text-transform:uppercase;color:#E4C79C">Controle preciso</span>
+<span style="font-size:12.5px;line-height:1.65;color:rgba(244,241,234,0.72)">Conforto pensado para cada ambiente.</span>
+</div>
+</div>
+
+<div data-el="cfCards" data-grid="cfCards" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(9px,0.9vw,14px);padding-top:clamp(4px,1vw,10px)">
+<div data-cfcard="0" data-spot="1" style="position:relative;overflow:hidden;display:flex;flex-direction:column;gap:9px;padding:clamp(13px,1.1vw,18px);border:1px solid rgba(228,199,156,0.16);background:rgba(4,8,14,0.5);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)">
+<span data-glow="1" style="position:absolute;top:0;left:0;width:260px;height:260px;margin:-130px 0 0 -130px;border-radius:50%;opacity:0;transition:opacity 500ms ease;pointer-events:none;background:radial-gradient(circle,rgba(228,199,156,0.16),rgba(228,199,156,0) 68%)"></span>
+<span data-accent="text" style="position:relative;color:#E4C79C"><i data-lucide="gauge" width="17" height="17" stroke-width="1.2"></i></span>
+<span data-accent="text" style="position:relative;font-size:9.5px;letter-spacing:0.24em;color:#E4C79C">01</span>
+<span style="position:relative;font-size:11.5px;letter-spacing:0.16em;text-transform:uppercase;color:#FBF9F5">Eficiência</span>
+<span style="position:relative;font-size:10.5px;line-height:1.7;color:rgba(244,241,234,0.56)">Equipamentos e soluções pensados para melhor desempenho.</span>
+</div>
+<div data-cfcard="1" data-spot="1" style="position:relative;overflow:hidden;display:flex;flex-direction:column;gap:9px;padding:clamp(13px,1.1vw,18px);border:1px solid rgba(228,199,156,0.16);background:rgba(4,8,14,0.5);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)">
+<span data-glow="1" style="position:absolute;top:0;left:0;width:260px;height:260px;margin:-130px 0 0 -130px;border-radius:50%;opacity:0;transition:opacity 500ms ease;pointer-events:none;background:radial-gradient(circle,rgba(228,199,156,0.16),rgba(228,199,156,0) 68%)"></span>
+<span data-accent="text" style="position:relative;color:#E4C79C"><i data-lucide="crosshair" width="17" height="17" stroke-width="1.2"></i></span>
+<span data-accent="text" style="position:relative;font-size:9.5px;letter-spacing:0.24em;color:#E4C79C">02</span>
+<span style="position:relative;font-size:11.5px;letter-spacing:0.16em;text-transform:uppercase;color:#FBF9F5">Precisão</span>
+<span style="position:relative;font-size:10.5px;line-height:1.7;color:rgba(244,241,234,0.56)">Climatização adequada para cada necessidade.</span>
+</div>
+<div data-cfcard="2" data-spot="1" style="position:relative;overflow:hidden;display:flex;flex-direction:column;gap:9px;padding:clamp(13px,1.1vw,18px);border:1px solid rgba(228,199,156,0.16);background:rgba(4,8,14,0.5);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)">
+<span data-glow="1" style="position:absolute;top:0;left:0;width:260px;height:260px;margin:-130px 0 0 -130px;border-radius:50%;opacity:0;transition:opacity 500ms ease;pointer-events:none;background:radial-gradient(circle,rgba(228,199,156,0.16),rgba(228,199,156,0) 68%)"></span>
+<span data-accent="text" style="position:relative;color:#E4C79C"><i data-lucide="shield-check" width="17" height="17" stroke-width="1.2"></i></span>
+<span data-accent="text" style="position:relative;font-size:9.5px;letter-spacing:0.24em;color:#E4C79C">03</span>
+<span style="position:relative;font-size:11.5px;letter-spacing:0.16em;text-transform:uppercase;color:#FBF9F5">Confiabilidade</span>
+<span style="position:relative;font-size:10.5px;line-height:1.7;color:rgba(244,241,234,0.56)">Instalação e suporte com atenção a cada detalhe.</span>
+</div>
+</div>
+</div>
+
+<div data-el="cfMediaBox" style="position:relative;overflow:hidden;height:min(64vh,560px);min-width:0;background:#05090F">
+<div data-el="cfMedia" style="position:absolute;inset:-4%;will-change:transform,filter">
+<image-slot id="cf-room" shape="rect" fit="cover" src="2a69d85b-384d-4f9a-bc87-6660b1f89bf8" placeholder="Foto: ambiente climatizado" style="width:100%;height:100%"></image-slot>
+</div>
+<div data-el="cfWarm" style="position:absolute;inset:0;pointer-events:none;mix-blend-mode:overlay;background:linear-gradient(165deg,rgba(255,150,54,0.55),rgba(255,86,24,0.3) 62%,rgba(120,40,10,0.28))"></div>
+<div data-el="cfCool" style="position:absolute;inset:0;pointer-events:none;opacity:0;mix-blend-mode:overlay;background:linear-gradient(200deg,rgba(120,190,255,0.42),rgba(36,92,160,0.24))"></div>
+<div style="position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(5,9,15,0.5),rgba(5,9,15,0.06) 34%,rgba(5,9,15,0.12) 58%,rgba(5,9,15,0.82))"></div>
+
+<svg data-el="cfFlow" sc-camel-view-box="0 0 600 400" sc-camel-preserve-aspect-ratio="none" style="position:absolute;inset:0;width:100%;height:100%;opacity:0;pointer-events:none">
+<g fill="none" stroke="rgba(226,240,255,0.5)" stroke-width="1" stroke-linecap="round">
+<path d="M-30 96 C 150 40 300 150 640 78" stroke-dasharray="14 300" style="animation:flowDash 9s linear infinite"></path>
+<path d="M-30 150 C 170 96 320 210 640 140" stroke-dasharray="10 320" style="animation:flowDash 11s linear infinite 0.8s"></path>
+<path d="M-30 214 C 160 168 330 268 640 196" stroke-dasharray="16 280" style="animation:flowDash 8.4s linear infinite 1.6s"></path>
+<path d="M-30 282 C 180 236 340 322 640 262" stroke-dasharray="9 340" style="animation:flowDash 12s linear infinite 0.4s"></path>
+</g>
+</svg>
+
+<div data-el="cfSweep" style="position:absolute;top:0;bottom:0;left:0;width:150px;pointer-events:none;opacity:0;transform:translateX(-160px);background:linear-gradient(90deg,rgba(228,199,156,0) 0%,rgba(228,199,156,0.32) 46%,rgba(255,236,200,0.75) 52%,rgba(228,199,156,0.28) 58%,rgba(228,199,156,0) 100%)"></div>
+
+<div style="position:absolute;left:0;right:0;bottom:0;padding:clamp(14px,1.6vw,22px);display:flex;flex-direction:column;gap:11px">
+<div style="display:flex;align-items:center;gap:clamp(12px,1.6vw,22px);flex-wrap:wrap;font-size:9.5px;letter-spacing:0.26em;text-transform:uppercase">
+<span data-el="cfState0" style="color:rgba(244,241,234,0.35);transition:color 500ms ease">01 Calor</span>
+<span data-el="cfState1" style="color:rgba(244,241,234,0.35);transition:color 500ms ease">02 Climatização</span>
+<span data-el="cfState2" style="color:rgba(244,241,234,0.35);transition:color 500ms ease">03 Conforto</span>
+</div>
+<div style="position:relative;height:1px;background:rgba(244,241,234,0.14)">
+<div data-el="cfBar" data-accent="bg" style="position:absolute;inset:0;transform:scaleX(0);transform-origin:0 50%;background:#E4C79C"></div>
+</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<section style="padding:clamp(66px,11vh,128px) clamp(20px,4vw,56px);background:#070C15">
+<div style="max-width:1320px;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:clamp(22px,3vw,38px);text-align:center">
+<p data-lines="1" style="margin:0;max-width:20ch;font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;font-size:clamp(30px,4.4vw,62px);line-height:1.15;color:#FBF9F5">
+<span style="display:block;overflow:hidden"><span data-line="1" style="display:block">Você não precisa ver o <span data-accent="text" style="color:#E4C79C">conforto</span>.</span></span>
+<span style="display:block;overflow:hidden"><span data-line="1" style="display:block">Você percebe.</span></span>
+</p>
+<a data-wa="1" data-reveal="1" data-d="220" data-spot="1" data-accent="fill" href="https://wa.me/559891717286" target="_blank" rel="noopener" style="position:relative;overflow:hidden;display:flex;align-items:center;gap:12px;padding:15px 27px;border-radius:999px;background:#E4C79C;color:#0A111E;font-size:10.5px;font-weight:500;letter-spacing:0.2em;text-transform:uppercase">
+<span data-glow="1" style="position:absolute;top:0;left:0;width:220px;height:220px;margin:-110px 0 0 -110px;border-radius:50%;opacity:0;transition:opacity 500ms ease;pointer-events:none;background:radial-gradient(circle,rgba(255,255,255,0.5),rgba(255,255,255,0) 66%)"></span>
+<span style="position:relative">Solicitar orçamento</span><span style="position:relative"><i data-lucide="arrow-right" width="14" height="14" stroke-width="1.5"></i></span>
+</a>
+<span data-reveal="1" data-d="320" style="font-size:9.5px;letter-spacing:0.28em;text-transform:uppercase;color:rgba(244,241,234,0.5)">Instalação • Manutenção • Assistência Técnica</span>
+</div>
+</section>
+
+<section style="position:relative;overflow:hidden">
+<div data-px="34" style="position:absolute;inset:-8% 0;will-change:transform"><image-slot id="site-stats" shape="rect" fit="cover" src="a4aab854-4807-475f-985a-a88d77cc54ae" placeholder="Foto de fundo" style="width:100%;height:100%"></image-slot></div>
+<div style="position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(8,14,25,0.965),rgba(8,14,25,0.93))"></div>
+<div style="position:relative;max-width:1320px;margin:0 auto;padding:clamp(48px,7.5vh,86px) clamp(20px,4vw,56px);display:flex;align-items:center;justify-content:space-between;gap:clamp(28px,4vw,60px);flex-wrap:wrap">
+<h2 data-lines="1" style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;font-size:clamp(26px,2.6vw,38px);line-height:1.22;color:#FBF9F5;min-width:min(240px,100%)">
+<span style="display:block;overflow:hidden"><span data-line="1" style="display:block">Números que</span></span>
+<span style="display:block;overflow:hidden"><span data-line="1" style="display:block">reforçam nossa</span></span>
+<span style="display:block;overflow:hidden"><span data-line="1" style="display:block">qualidade.</span></span>
+</h2>
+<div style="flex:1 1 520px;display:flex;align-items:center;justify-content:space-between;gap:clamp(14px,2vw,30px);flex-wrap:wrap">
+<div data-reveal="1" style="display:flex;flex-direction:column;gap:10px;min-width:116px">
+<span data-accent="text" style="color:#E4C79C"><i data-lucide="users" width="21" height="21" stroke-width="1.1"></i></span>
+<span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(27px,2.4vw,35px);line-height:1;color:#FBF9F5">+1.000</span>
+<span style="font-size:9.5px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(244,241,234,0.55)">Clientes atendidos</span>
+</div>
+<span data-flowarrow="1" data-accent="text" style="color:rgba(228,199,156,0.4)"><i data-lucide="arrow-right" width="16" height="16" stroke-width="1.2"></i></span>
+<div data-reveal="2" style="display:flex;flex-direction:column;gap:10px;min-width:116px">
+<span data-accent="text" style="color:#E4C79C"><i data-lucide="award" width="21" height="21" stroke-width="1.1"></i></span>
+<span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(27px,2.4vw,35px);line-height:1;color:#FBF9F5">+5 anos</span>
+<span style="font-size:9.5px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(244,241,234,0.55)">de experiência</span>
+</div>
+<span data-flowarrow="1" data-accent="text" style="color:rgba(228,199,156,0.4)"><i data-lucide="arrow-right" width="16" height="16" stroke-width="1.2"></i></span>
+<div data-reveal="3" style="display:flex;flex-direction:column;gap:10px;min-width:116px">
+<span data-accent="text" style="color:#E4C79C"><i data-lucide="shield-check" width="21" height="21" stroke-width="1.1"></i></span>
+<span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(27px,2.4vw,35px);line-height:1;color:#FBF9F5">100%</span>
+<span style="font-size:9.5px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(244,241,234,0.55)">Satisfação dos clientes</span>
+</div>
+<span data-flowarrow="1" data-accent="text" style="color:rgba(228,199,156,0.4)"><i data-lucide="arrow-right" width="16" height="16" stroke-width="1.2"></i></span>
+<div data-reveal="4" style="display:flex;flex-direction:column;gap:10px;min-width:116px">
+<span data-accent="text" style="color:#E4C79C"><i data-lucide="clock" width="21" height="21" stroke-width="1.1"></i></span>
+<span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(27px,2.4vw,35px);line-height:1;color:#FBF9F5">24h</span>
+<span style="font-size:9.5px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(244,241,234,0.55)">Atendimento emergencial</span>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding:clamp(66px,10vh,124px) clamp(20px,4vw,56px);background:#0A111E">
+<div data-grid="howOuter" style="max-width:1320px;margin:0 auto;display:grid;grid-template-columns:minmax(0,0.9fr) minmax(0,2fr);gap:clamp(36px,4vw,72px)">
+<div style="display:flex;flex-direction:column;gap:clamp(16px,1.8vw,24px);max-width:400px">
+<span data-reveal="1" data-accent="text" style="font-size:10.5px;letter-spacing:0.32em;text-transform:uppercase;color:#E4C79C">Como funciona</span>
+<h2 data-lines="1" style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;font-size:clamp(28px,3vw,43px);line-height:1.2;color:#FBF9F5">
+<span style="display:block;overflow:hidden"><span data-line="1" style="display:block">Do primeiro contato</span></span>
+<span style="display:block;overflow:hidden"><span data-line="1" style="display:block">à solução completa.</span></span>
+</h2>
+<p data-reveal="1" data-d="180" style="margin:0;max-width:40ch;font-size:12.5px;line-height:1.9;color:rgba(244,241,234,0.68);text-wrap:pretty">Um processo simples, transparente e eficiente para você não se preocupar com nada.</p>
+<a data-wa="1" data-reveal="1" data-d="260" data-spot="1" data-accent="fill" href="https://wa.me/559891717286" target="_blank" rel="noopener" style="position:relative;overflow:hidden;align-self:flex-start;display:flex;align-items:center;gap:12px;margin-top:6px;padding:14px 25px;border-radius:999px;background:#E4C79C;color:#0A111E;font-size:10px;font-weight:500;letter-spacing:0.2em;text-transform:uppercase">
+<span data-glow="1" style="position:absolute;top:0;left:0;width:220px;height:220px;margin:-110px 0 0 -110px;border-radius:50%;opacity:0;transition:opacity 500ms ease;pointer-events:none;background:radial-gradient(circle,rgba(255,255,255,0.5),rgba(255,255,255,0) 66%)"></span>
+<span style="position:relative">Solicitar orçamento</span><span style="position:relative"><i data-lucide="arrow-right" width="14" height="14" stroke-width="1.5"></i></span>
+</a>
+</div>
+<div style="display:flex;align-items:flex-start;justify-content:space-between;gap:clamp(16px,2vw,28px);flex-wrap:wrap">
+<div data-reveal="1" style="flex:1 1 170px;display:flex;flex-direction:column;gap:14px;max-width:230px">
+<span data-accent="text" style="color:#E4C79C"><i data-lucide="message-circle" width="26" height="26" stroke-width="1.1"></i></span>
+<span style="display:flex;flex-direction:column;gap:5px"><span data-accent="text" style="font-size:10.5px;letter-spacing:0.22em;color:#E4C79C">01</span><span style="font-size:13.5px;color:#FBF9F5">Solicitação</span></span>
+<span style="font-size:10.5px;line-height:1.75;color:rgba(244,241,234,0.55)">Você entra em contato conosco e nos informa a sua necessidade.</span>
+</div>
+<span data-flowarrow="1" data-accent="text" style="color:rgba(228,199,156,0.4);padding-top:7px"><i data-lucide="arrow-right" width="16" height="16" stroke-width="1.2"></i></span>
+<div data-reveal="2" style="flex:1 1 170px;display:flex;flex-direction:column;gap:14px;max-width:230px">
+<span data-accent="text" style="color:#E4C79C"><i data-lucide="clipboard-check" width="26" height="26" stroke-width="1.1"></i></span>
+<span style="display:flex;flex-direction:column;gap:5px"><span data-accent="text" style="font-size:10.5px;letter-spacing:0.22em;color:#E4C79C">02</span><span style="font-size:13.5px;color:#FBF9F5">Visita Técnica</span></span>
+<span style="font-size:10.5px;line-height:1.75;color:rgba(244,241,234,0.55)">Nossa equipe vai até o local para avaliar e entender o melhor para o seu projeto.</span>
+</div>
+<span data-flowarrow="1" data-accent="text" style="color:rgba(228,199,156,0.4);padding-top:7px"><i data-lucide="arrow-right" width="16" height="16" stroke-width="1.2"></i></span>
+<div data-reveal="3" style="flex:1 1 170px;display:flex;flex-direction:column;gap:14px;max-width:230px">
+<span data-accent="text" style="color:#E4C79C"><i data-lucide="file-text" width="26" height="26" stroke-width="1.1"></i></span>
+<span style="display:flex;flex-direction:column;gap:5px"><span data-accent="text" style="font-size:10.5px;letter-spacing:0.22em;color:#E4C79C">03</span><span style="font-size:13.5px;color:#FBF9F5">Proposta</span></span>
+<span style="font-size:10.5px;line-height:1.75;color:rgba(244,241,234,0.55)">Apresentamos a melhor solução com condições especiais.</span>
+</div>
+<span data-flowarrow="1" data-accent="text" style="color:rgba(228,199,156,0.4);padding-top:7px"><i data-lucide="arrow-right" width="16" height="16" stroke-width="1.2"></i></span>
+<div data-reveal="4" style="flex:1 1 170px;display:flex;flex-direction:column;gap:14px;max-width:230px">
+<span data-accent="text" style="color:#E4C79C"><i data-lucide="cog" width="26" height="26" stroke-width="1.1"></i></span>
+<span style="display:flex;flex-direction:column;gap:5px"><span data-accent="text" style="font-size:10.5px;letter-spacing:0.22em;color:#E4C79C">04</span><span style="font-size:13.5px;color:#FBF9F5">Execução</span></span>
+<span style="font-size:10.5px;line-height:1.75;color:rgba(244,241,234,0.55)">Realizamos o serviço com agilidade e qualidade garantida.</span>
+</div>
+</div>
+</div>
+</section>
+
+<section id="contato" style="padding:clamp(60px,9vh,112px) clamp(20px,4vw,56px);background:#0C1424;border-top:1px solid rgba(228,199,156,0.12)">
+<div style="max-width:1320px;margin:0 auto;display:flex;align-items:flex-end;justify-content:space-between;gap:clamp(30px,4vw,64px);flex-wrap:wrap">
+<div style="display:flex;flex-direction:column;gap:clamp(14px,1.6vw,22px)">
+<span data-reveal="1" data-accent="text" style="font-size:10.5px;letter-spacing:0.32em;text-transform:uppercase;color:#E4C79C">Fale com a gente</span>
+<h2 data-lines="1" style="margin:0;font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;font-size:clamp(28px,3.1vw,45px);line-height:1.18;color:#FBF9F5">
+<span style="display:block;overflow:hidden"><span data-line="1" style="display:block">Vamos resolver sua</span></span>
+<span style="display:block;overflow:hidden"><span data-line="1" style="display:block">refrigeração hoje.</span></span>
+</h2>
+<div data-reveal="1" data-d="200" style="display:flex;gap:clamp(20px,3vw,44px);flex-wrap:wrap;margin-top:6px">
+<a href="tel:+559891717286" style="display:flex;flex-direction:column;gap:6px"><span style="font-size:9.5px;letter-spacing:0.24em;text-transform:uppercase;color:rgba(244,241,234,0.5)">Telefone</span><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:19px">(98) 9171-7286</span></a>
+<a href="https://wa.me/559891717286" style="display:flex;flex-direction:column;gap:6px"><span style="font-size:9.5px;letter-spacing:0.24em;text-transform:uppercase;color:rgba(244,241,234,0.5)">WhatsApp</span><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:19px">(98) 9171-7286</span></a>
+<a href="https://www.instagram.com/edufrio_ma" target="_blank" rel="noopener" style="display:flex;flex-direction:column;gap:6px"><span style="font-size:9.5px;letter-spacing:0.24em;text-transform:uppercase;color:rgba(244,241,234,0.5)">Instagram</span><span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:19px">@edufrio_ma</span></a>
+</div>
+</div>
+<a data-reveal="1" data-d="280" data-spot="1" data-accent="fill" href="tel:+559891717286" style="position:relative;overflow:hidden;display:flex;align-items:center;gap:12px;padding:15px 27px;border-radius:999px;background:#E4C79C;color:#0A111E;font-size:10.5px;font-weight:500;letter-spacing:0.2em;text-transform:uppercase">
+<span data-glow="1" style="position:absolute;top:0;left:0;width:220px;height:220px;margin:-110px 0 0 -110px;border-radius:50%;opacity:0;transition:opacity 500ms ease;pointer-events:none;background:radial-gradient(circle,rgba(255,255,255,0.5),rgba(255,255,255,0) 66%)"></span>
+<span style="position:relative">Atendimento emergencial 24h</span><span style="position:relative"><i data-lucide="phone" width="14" height="14" stroke-width="1.5"></i></span>
+</a>
+</div>
+</section>
+
+<footer style="padding:clamp(26px,3.4vh,38px) clamp(20px,4vw,56px);background:#0A111E;border-top:1px solid rgba(244,241,234,0.08)">
+<div style="max-width:1320px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap">
+<div style="display:flex;align-items:center;gap:11px">
+<img src="681cdcc3-580b-47b9-a628-a4dfab6c2276" alt="Edu Frio" style="display:block;height:22px;width:auto;opacity:0.9">
+<span style="font-size:10px;letter-spacing:0.26em;text-transform:uppercase;color:rgba(244,241,234,0.6)">Edu Frio Refrigeração</span>
+</div>
+<div style="display:flex;gap:clamp(16px,2.4vw,32px);font-size:9.5px;letter-spacing:0.22em;text-transform:uppercase;color:rgba(244,241,234,0.5)">
+<a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a><a href="https://www.instagram.com/edufrio_ma" target="_blank" rel="noopener">Instagram</a>
+</div>
+<span style="font-size:9.5px;letter-spacing:0.14em;color:rgba(244,241,234,0.34)">© 2026 · Todos os direitos reservados</span>
+</div>
+</footer>
+
+</div>
+</div>

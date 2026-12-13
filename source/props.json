@@ -1,0 +1,63 @@
+{
+  "whatsapp": {
+    "editor": "text",
+    "default": "559891717286",
+    "tsType": "string",
+    "section": "Contato"
+  },
+  "whatsappMessage": {
+    "editor": "text",
+    "default": "Olá, Edu Frio! Gostaria de solicitar um orçamento.",
+    "tsType": "string",
+    "section": "Contato"
+  },
+  "accent": {
+    "editor": "color",
+    "default": "#E4C79C",
+    "tsType": "string",
+    "section": "Marca",
+    "options": [
+      "#E4C79C",
+      "#4FB6F4",
+      "#9FC3D8",
+      "#E8E4DA"
+    ]
+  },
+  "intro": {
+    "editor": "boolean",
+    "default": true,
+    "tsType": "boolean",
+    "section": "Marca"
+  },
+  "motion": {
+    "editor": "range",
+    "default": 1,
+    "min": 0,
+    "max": 1.6,
+    "step": 0.1,
+    "tsType": "number",
+    "section": "Movimento"
+  },
+  "heroDepth": {
+    "editor": "range",
+    "default": 260,
+    "min": 160,
+    "max": 420,
+    "step": 20,
+    "unit": "vh",
+    "tsType": "number",
+    "section": "Movimento"
+  },
+  "showProgress": {
+    "editor": "boolean",
+    "default": true,
+    "tsType": "boolean",
+    "section": "Movimento"
+  },
+  "spotlight": {
+    "editor": "boolean",
+    "default": true,
+    "tsType": "boolean",
+    "section": "Marca"
+  }
+}

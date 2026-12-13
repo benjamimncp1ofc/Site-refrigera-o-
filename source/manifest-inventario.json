@@ -1,0 +1,211 @@
+{
+  "source_url": "https://edufriorefrigeracao2.vercel.app/",
+  "resources": {
+    "heroPhoto": "assets/images/hero.png",
+    "instalacao": "assets/images/instalacao.png",
+    "manutencao": "assets/images/manutencao.png",
+    "comercial": "assets/images/comercial.png",
+    "camara": "assets/images/camara-fria.png",
+    "pecas": "assets/images/pecas.png",
+    "assistencia": "assets/images/assistencia.png",
+    "equipe": "assets/images/equipe.png",
+    "https://unpkg.com/react@18.3.1/umd/react.production.min.js": "assets/js/react.production.min.js",
+    "https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js": "assets/js/react-dom.production.min.js"
+  },
+  "assets": [
+    {
+      "uuid": "681cdcc3-580b-47b9-a628-a4dfab6c2276",
+      "file": "assets/images/logo-edufrio.png",
+      "mime": "image/png",
+      "compressed_in_bundle": false,
+      "bytes": 212132,
+      "sha256": "0002fd4c057d0fee41dea521ef5afce4b3ae1ab8d618e835b019b87bf3b87e68",
+      "dimensions": "626x298",
+      "mode": "RGBA"
+    },
+    {
+      "uuid": "a4f41e7e-59f4-4fd1-8e30-ef8819c9a804",
+      "file": "assets/images/pecas.png",
+      "mime": "image/png",
+      "compressed_in_bundle": false,
+      "bytes": 388549,
+      "sha256": "c8a9bc7f917b4f9660655efc5eeaaf6032e90fec8668136d9a8dde997f3ca470",
+      "dimensions": "504x516",
+      "mode": "RGBA"
+    },
+    {
+      "uuid": "ab4cd625-9146-45a1-beda-fc99d54042c1",
+      "file": "assets/images/manutencao.png",
+      "mime": "image/png",
+      "compressed_in_bundle": false,
+      "bytes": 312719,
+      "sha256": "f0d32e8bc47e396a8fe8045f87a6ae56057b423b4d77c45e69a141255c4a71a5",
+      "dimensions": "638x510",
+      "mode": "RGBA"
+    },
+    {
+      "uuid": "4dace416-4d5b-40ce-88a3-f7ffaac3328b",
+      "file": "assets/images/camara-fria.png",
+      "mime": "image/png",
+      "compressed_in_bundle": false,
+      "bytes": 383541,
+      "sha256": "fd69197a0f018cf40e50858c7b9c37d98c364996718aa1fc92f493591b80004b",
+      "dimensions": "510x514",
+      "mode": "RGBA"
+    },
+    {
+      "uuid": "a3d75abe-8830-4bc6-9ca4-d0330efe061e",
+      "file": "assets/images/equipe.png",
+      "mime": "image/png",
+      "compressed_in_bundle": false,
+      "bytes": 259222,
+      "sha256": "d49bec05af8346cfdae542bee0cd3faaf72ff39fb61ee92e88568a3611d18969",
+      "dimensions": "438x512",
+      "mode": "RGBA"
+    },
+    {
+      "uuid": "4be97ece-bb5f-4076-99d3-cd8740f3ddb0",
+      "file": "assets/images/comercial.png",
+      "mime": "image/png",
+      "compressed_in_bundle": false,
+      "bytes": 743491,
+      "sha256": "fdeba3ecc6b8325949c727416d019b8c6540f5885154399bc2ca0ab05cd3ddd3",
+      "dimensions": "770x514",
+      "mode": "RGBA"
+    },
+    {
+      "uuid": "2a69d85b-384d-4f9a-bc87-6660b1f89bf8",
+      "file": "assets/images/instalacao.png",
+      "mime": "image/png",
+      "compressed_in_bundle": false,
+      "bytes": 528636,
+      "sha256": "440bcfcc4786b64b0994afb4c77cc21bd270a32a5117b6b5be5eec8c1cf6b560",
+      "dimensions": "770x516",
+      "mode": "RGBA"
+    },
+    {
+      "uuid": "eb73e0f0-b8f7-4fba-89c2-97669a588beb",
+      "file": "assets/images/assistencia.png",
+      "mime": "image/png",
+      "compressed_in_bundle": false,
+      "bytes": 445815,
+      "sha256": "c6dd71345982b62a842531fbfdb5ea2bc6421596fcfe960b077c20dc6fb0781b",
+      "dimensions": "769x509",
+      "mode": "RGBA"
+    },
+    {
+      "uuid": "a4aab854-4807-475f-985a-a88d77cc54ae",
+      "file": "assets/images/hero.png",
+      "mime": "image/png",
+      "compressed_in_bundle": false,
+      "bytes": 1993479,
+      "sha256": "d2eddda253ee83defdd7c1fe25765ed2e94270dbfcf3e1720afd6369693a1e68",
+      "dimensions": "1672x941",
+      "mode": "RGB"
+    },
+    {
+      "uuid": "ac83bb6d-4f4d-44dc-a458-65806c25b9d9",
+      "file": "assets/js/react.production.min.js",
+      "mime": "text/javascript",
+      "compressed_in_bundle": true,
+      "bytes": 10751,
+      "sha256": "d949f1c3687aedadcedac85261865f29b17cd273997e7f6b2bfc53b2f9d4c4dd"
+    },
+    {
+      "uuid": "11cace32-4a54-490f-b9b7-bcc7bab6c219",
+      "file": "assets/js/react-dom.production.min.js",
+      "mime": "text/javascript",
+      "compressed_in_bundle": true,
+      "bytes": 131835,
+      "sha256": "35f4f974f4b2bcd44da73963347f8952e341f83909e4498227d4e26b98f66f0d"
+    },
+    {
+      "uuid": "1c49789b-7877-4604-b16e-b444f2046732",
+      "file": "assets/js/lucide.min.js",
+      "mime": "text/javascript",
+      "compressed_in_bundle": true,
+      "bytes": 439465,
+      "sha256": "621aebb75317335da861ecaaf91faca006e60cdf6230d094804e12dfa8260301"
+    },
+    {
+      "uuid": "04b1f6e0-6a1b-4436-90e1-5cd424aac88a",
+      "file": "assets/js/dc-runtime.js",
+      "mime": "text/javascript",
+      "compressed_in_bundle": true,
+      "bytes": 69150,
+      "sha256": "8fe7df74405f3c55f49b7249c74ea1397e65d07dea2b1bd3b4a489bec2e28cbe"
+    },
+    {
+      "uuid": "d37b0423-2d81-4e57-9016-bb6840849810",
+      "file": "assets/js/image-slot.js",
+      "mime": "text/javascript",
+      "compressed_in_bundle": true,
+      "bytes": 65350,
+      "sha256": "fff26d081c8d9d60870f86c7539a5d179b9cdab15e67f2b205508a068e7c7ff6"
+    },
+    {
+      "uuid": "4768aa96-e8df-4179-99c8-d8b1030b7119",
+      "file": "assets/fonts/cormorant-garamond-300-normal-cyrillic-ext.woff2",
+      "mime": "font/woff2",
+      "compressed_in_bundle": false,
+      "bytes": 23416,
+      "sha256": "a4d7cf345b8091e1d2c8c5c8fa3bd0f9bb9d00bc8988185471db398ddb5ae4c4"
+    },
+    {
+      "uuid": "33340120-292e-43f1-a852-28ba511e670e",
+      "file": "assets/fonts/cormorant-garamond-300-normal-cyrillic.woff2",
+      "mime": "font/woff2",
+      "compressed_in_bundle": false,
+      "bytes": 21168,
+      "sha256": "017fab69b4be8ffc08ca312823327989ade6dc3d948f0afa125e12ec2e5e7ca1"
+    },
+    {
+      "uuid": "ff42ea09-b4a4-4662-bdb0-f06a13f763b7",
+      "file": "assets/fonts/cormorant-garamond-300-normal-vietnamese.woff2",
+      "mime": "font/woff2",
+      "compressed_in_bundle": false,
+      "bytes": 11220,
+      "sha256": "6252e819a7665ae512c2d046308a9016ada63c06d0d8f96984c4b29f6c9e1bd2"
+    },
+    {
+      "uuid": "0bb8e6e6-8103-449f-9f73-878d10de0044",
+      "file": "assets/fonts/cormorant-garamond-300-normal-latin-ext.woff2",
+      "mime": "font/woff2",
+      "compressed_in_bundle": false,
+      "bytes": 33736,
+      "sha256": "cfa9a397d86f66c5c51775a2500a712d5f632a04f0c5eca6930dfaf612d4566d"
+    },
+    {
+      "uuid": "0058262e-1d55-42c5-aa4f-ff72818d9fe8",
+      "file": "assets/fonts/cormorant-garamond-300-normal-latin.woff2",
+      "mime": "font/woff2",
+      "compressed_in_bundle": false,
+      "bytes": 37640,
+      "sha256": "d80df8ff5aecd299a61549f9e29ab1ed0b9b05f4ea71d50fe978e07d5240b235"
+    },
+    {
+      "uuid": "a6852d65-704e-4c77-a27f-6a6d237ab361",
+      "file": "assets/fonts/jost-300-normal-cyrillic.woff2",
+      "mime": "font/woff2",
+      "compressed_in_bundle": false,
+      "bytes": 10140,
+      "sha256": "732ac61fdb7b964d3edfe40fe4a96aba1d1e34c349aebf0353118f8bda4aabdb"
+    },
+    {
+      "uuid": "ee78c52d-b91d-48cc-bb55-d38107593f46",
+      "file": "assets/fonts/jost-300-normal-latin-ext.woff2",
+      "mime": "font/woff2",
+      "compressed_in_bundle": false,
+      "bytes": 17104,
+      "sha256": "312ef2b80cefd8d6fd0e8553536862e7103f80be117a5aeba333dac68e4c0a6a"
+    },
+    {
+      "uuid": "6fde25b4-e2c6-4462-82ec-fbacaa6b59d2",
+      "file": "assets/fonts/jost-300-normal-latin.woff2",
+      "mime": "font/woff2",
+      "compressed_in_bundle": false,
+      "bytes": 26576,
+      "sha256": "7726a5cd6f3c0e876c028ea2a643d45f7aad4b0f164b70966c669f4a4668f4b9"
+    }
+  ]
+}

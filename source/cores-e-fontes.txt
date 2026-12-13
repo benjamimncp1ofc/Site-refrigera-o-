@@ -1,0 +1,18 @@
+FONTES
+Cormorant Garamond
+Jost
+
+CORES (hex encontrados no código)
+#05090F
+#070C15
+#0A111E
+#0C1424
+#0E1829
+#4FB6F4
+#8FDBFF
+#9FC3D8
+#E4C79C
+#E8E4DA
+#EEF1F4
+#F4F1EA
+#FBF9F5

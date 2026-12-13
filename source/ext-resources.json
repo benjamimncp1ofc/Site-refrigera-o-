@@ -1,0 +1,50 @@
+[
+  {
+    "id": "heroPhoto",
+    "uuid": "a4aab854-4807-475f-985a-a88d77cc54ae"
+  },
+  {
+    "id": "instalacao",
+    "uuid": "2a69d85b-384d-4f9a-bc87-6660b1f89bf8"
+  },
+  {
+    "id": "manutencao",
+    "uuid": "ab4cd625-9146-45a1-beda-fc99d54042c1"
+  },
+  {
+    "id": "comercial",
+    "uuid": "4be97ece-bb5f-4076-99d3-cd8740f3ddb0"
+  },
+  {
+    "id": "camara",
+    "uuid": "4dace416-4d5b-40ce-88a3-f7ffaac3328b"
+  },
+  {
+    "id": "pecas",
+    "uuid": "a4f41e7e-59f4-4fd1-8e30-ef8819c9a804"
+  },
+  {
+    "id": "assistencia",
+    "uuid": "eb73e0f0-b8f7-4fba-89c2-97669a588beb"
+  },
+  {
+    "id": "equipe",
+    "uuid": "a3d75abe-8830-4bc6-9ca4-d0330efe061e"
+  },
+  {
+    "id": "https://unpkg.com/react@18.3.1/umd/react.production.min.js",
+    "uuid": "ac83bb6d-4f4d-44dc-a458-65806c25b9d9"
+  },
+  {
+    "id": "https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js",
+    "uuid": "11cace32-4a54-490f-b9b7-bcc7bab6c219"
+  },
+  {
+    "id": "https://unpkg.com/react@18.3.1/umd/react.production.min.js",
+    "uuid": "ac83bb6d-4f4d-44dc-a458-65806c25b9d9"
+  },
+  {
+    "id": "https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js",
+    "uuid": "11cace32-4a54-490f-b9b7-bcc7bab6c219"
+  }
+]
