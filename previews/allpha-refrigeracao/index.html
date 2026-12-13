@@ -372,9 +372,9 @@ svg{display:block}
 <span style="font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(20px,2vw,28px);line-height:1;color:rgba(244,241,234,0.6)">°C</span>
 </div>
 <div style="display:flex;flex-direction:column;gap:7px;padding-top:4px">
-<span data-el="cfStop0" style="font-size:11.5px;letter-spacing:0.22em;color:rgba(244,241,234,0.3)">32°</span>
-<span data-el="cfStop1" style="font-size:11.5px;letter-spacing:0.22em;color:rgba(244,241,234,0.3)">26°</span>
-<span data-el="cfStop2" style="font-size:11.5px;letter-spacing:0.22em;color:rgba(244,241,234,0.3)">22°</span>
+<span data-el="cfStop0" style="font-size:11.5px;letter-spacing:0.22em;color:rgba(244,241,234,0.58)">32°</span>
+<span data-el="cfStop1" style="font-size:11.5px;letter-spacing:0.22em;color:rgba(244,241,234,0.58)">26°</span>
+<span data-el="cfStop2" style="font-size:11.5px;letter-spacing:0.22em;color:rgba(244,241,234,0.58)">22°</span>
 </div>
 </div>
 <div style="display:flex;flex-direction:column;gap:7px;min-width:min(200px,100%)">
@@ -429,9 +429,9 @@ svg{display:block}
 
 <div style="position:absolute;left:0;right:0;bottom:0;padding:clamp(14px,1.6vw,22px);display:flex;flex-direction:column;gap:11px">
 <div style="display:flex;align-items:center;gap:clamp(12px,1.6vw,22px);flex-wrap:wrap;font-size:11.5px;letter-spacing:0.26em;text-transform:uppercase">
-<span data-el="cfState0" style="color:rgba(244,241,234,0.35);transition:color 500ms ease">01 Calor</span>
-<span data-el="cfState1" style="color:rgba(244,241,234,0.35);transition:color 500ms ease">02 Climatização</span>
-<span data-el="cfState2" style="color:rgba(244,241,234,0.35);transition:color 500ms ease">03 Conforto</span>
+<span data-el="cfState0" style="color:rgba(244,241,234,0.6);transition:color 500ms ease">01 Calor</span>
+<span data-el="cfState1" style="color:rgba(244,241,234,0.6);transition:color 500ms ease">02 Climatização</span>
+<span data-el="cfState2" style="color:rgba(244,241,234,0.6);transition:color 500ms ease">03 Conforto</span>
 </div>
 <div style="position:relative;height:1px;background:rgba(244,241,234,0.14)">
 <div data-el="cfBar" data-accent="bg" style="position:absolute;inset:0;transform:scaleX(0);transform-origin:0 50%;background:#2EA3E8"></div>
@@ -842,7 +842,7 @@ class Component extends DCLogic {
     const stage = p < 0.36 ? 0 : p < 0.7 ? 1 : 2;
     for (let i = 0; i < 3; i++) {
       c.states[i].style.color = i === stage ? (this.props.accent || '#2EA3E8') : 'rgba(244,241,234,0.32)';
-      c.stops[i].style.color = i === stage ? 'rgba(244,241,234,0.9)' : 'rgba(244,241,234,0.3)';
+      c.stops[i].style.color = i === stage ? 'rgba(244,241,234,0.9)' : 'rgba(244,241,234,0.58)';
     }
 
     for (let i = 0; i < c.rows.length; i++) {
